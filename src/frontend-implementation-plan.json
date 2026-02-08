@@ -1,0 +1,262 @@
+{
+  "kind": "implementation_plan",
+  "version": "1.0",
+  "title": "Letter-themed multi-page SPA with envelope navigation and final illustration",
+  "requirements": [
+    {
+      "id": "REQ-1",
+      "summary": "Create a 4-page frontend-only SPA with client-side navigation between Home, Letter 1, Letter 2, and Final illustration pages.",
+      "acceptanceCriteria": [
+        "Home page renders and provides navigation to Letter 1 and Letter 2 pages.",
+        "Letter 1 page includes a button that navigates back to the Home page.",
+        "Letter 2 page includes a button that navigates to the Final illustration page.",
+        "All navigation works via in-app routing (no full page reload required for navigation)."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "create",
+          "description": "Implement app-level client-side routing and route layout wiring for the four required pages (Home, Letter 1, Letter 2, Final illustration), ensuring navigation stays within the SPA."
+        },
+        {
+          "path": "frontend/src/pages/HomePage.tsx",
+          "operation": "create",
+          "description": "Create the Home page view and ensure it is reachable from the router and can navigate to Letter 1 and Letter 2 pages."
+        },
+        {
+          "path": "frontend/src/pages/Letter1Page.tsx",
+          "operation": "create",
+          "description": "Create the Letter 1 page view and ensure it is reachable from the router and can navigate back to Home via an in-app navigation button."
+        },
+        {
+          "path": "frontend/src/pages/Letter2Page.tsx",
+          "operation": "create",
+          "description": "Create the Letter 2 page view and ensure it is reachable from the router and can navigate to the Final illustration page via an in-app navigation button."
+        },
+        {
+          "path": "frontend/src/pages/FinalIllustrationPage.tsx",
+          "operation": "create",
+          "description": "Create the Final illustration page view and ensure it is reachable from the router."
+        }
+      ]
+    },
+    {
+      "id": "REQ-2",
+      "summary": "Implement the Home page with embedded blackletter/fraktur title font, two red sealed envelope visuals labeled letter 1/letter 2, and the exact note text; clicking envelopes navigates to the corresponding pages.",
+      "acceptanceCriteria": [
+        "The Home page title text matches the provided string exactly (including emojis and parentheses).",
+        "The title uses an embedded web font with a blackletter/fraktur appearance (not a default system font).",
+        "Two envelope visuals are visible, styled similarly and clearly red/sealed, each with the correct label.",
+        "Clicking each envelope navigates to the correct letter page.",
+        "The text \"(pick letter 1 first)\" is displayed exactly under the envelopes."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/pages/HomePage.tsx",
+          "operation": "modify",
+          "description": "Add the exact title string, envelope visuals (using the generated envelope images), labels, and the exact \"(pick letter 1 first)\" note; wire envelope clicks to in-app navigation to Letter 1 and Letter 2."
+        },
+        {
+          "path": "frontend/src/index.css",
+          "operation": "create",
+          "description": "Define embedded @font-face for the blackletter/fraktur title font and apply a Home title class that uses it (do not rely on device fonts)."
+        },
+        {
+          "path": "frontend/public/assets/fonts/title-fraktur.woff2",
+          "operation": "create",
+          "description": "Add a bundled blackletter/fraktur-style webfont file used by the Home page title."
+        },
+        {
+          "path": "frontend/public/assets/generated/envelope-red-1.dim_512x512.png",
+          "operation": "create",
+          "description": "Add the required generated image asset for Home page envelope visual #1."
+        },
+        {
+          "path": "frontend/public/assets/generated/envelope-red-2.dim_512x512.png",
+          "operation": "create",
+          "description": "Add the required generated image asset for Home page envelope visual #2."
+        }
+      ]
+    },
+    {
+      "id": "REQ-3",
+      "summary": "Implement Letter 1 page with embedded readable copperplate-calligraphy-style cursive font, paper-texture background, exact letter text, and a button labeled exactly to return to Home.",
+      "acceptanceCriteria": [
+        "Letter 1 page uses an embedded cursive/calligraphy font that is readable and visually copperplate-inspired.",
+        "Letter 1 page background resembles letter paper (texture).",
+        "The Letter 1 text content matches exactly (including emojis and line breaks).",
+        "A button labeled exactly \"go back for second letter\" is present at the end and returns to Home page when clicked."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/pages/Letter1Page.tsx",
+          "operation": "modify",
+          "description": "Render the provided Letter 1 text exactly (including line breaks/emojis), apply the letter-paper background texture, apply the embedded cursive font styling, and add a button labeled exactly \"go back for second letter\" that navigates to Home."
+        },
+        {
+          "path": "frontend/src/index.css",
+          "operation": "modify",
+          "description": "Define embedded @font-face for the readable copperplate-inspired cursive font and shared letter-page typography/background utility classes."
+        },
+        {
+          "path": "frontend/public/assets/fonts/letter-cursive.woff2",
+          "operation": "create",
+          "description": "Add a bundled readable cursive/calligraphy webfont file used by Letter 1 and Letter 2 pages."
+        },
+        {
+          "path": "frontend/public/assets/generated/paper-texture.dim_2048x2048.png",
+          "operation": "create",
+          "description": "Add the required generated paper texture background image used on letter pages."
+        }
+      ]
+    },
+    {
+      "id": "REQ-4",
+      "summary": "Implement Letter 2 page using the same embedded cursive font and paper background as Letter 1, rendering the exact letter text and a button to navigate to the Final illustration page.",
+      "acceptanceCriteria": [
+        "Letter 2 page uses the same embedded cursive/calligraphy font as Letter 1.",
+        "Letter 2 page background matches the same letter-paper theme as Letter 1.",
+        "The Letter 2 text content matches exactly (including emojis and line breaks).",
+        "A button exists below the letter that navigates to the Final illustration page."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/pages/Letter2Page.tsx",
+          "operation": "modify",
+          "description": "Render the provided Letter 2 text exactly (including line breaks/emojis), reuse the same letter-paper background and embedded cursive font styling as Letter 1, and add a button below the letter that navigates to the Final illustration page."
+        },
+        {
+          "path": "frontend/src/index.css",
+          "operation": "modify",
+          "description": "Ensure shared letter-page styles (paper texture background + cursive font + spacing) are reusable by both Letter 1 and Letter 2 without duplication."
+        }
+      ]
+    },
+    {
+      "id": "REQ-5",
+      "summary": "Implement the Final illustration page with white background, repeating hearts+soccer pattern, centered illustration, and exact footer text.",
+      "acceptanceCriteria": [
+        "Final page background is white.",
+        "A hearts + soccer balls repeating pattern is visible.",
+        "A centered illustration matching the described scene is displayed.",
+        "The text \"forever😃😝\" appears below the illustration exactly."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/pages/FinalIllustrationPage.tsx",
+          "operation": "modify",
+          "description": "Lay out the final page with a white base, apply the repeating pattern background using the generated pattern image, render the generated centered illustration, and display the exact text \"forever😃😝\" below it."
+        },
+        {
+          "path": "frontend/public/assets/generated/pattern-hearts-soccer.dim_512x512.png",
+          "operation": "create",
+          "description": "Add the required generated seamless repeating pattern tile (hearts + soccer balls) for the Final illustration page background."
+        },
+        {
+          "path": "frontend/public/assets/generated/illustration-soccer-cheer.dim_1200x900.png",
+          "operation": "create",
+          "description": "Add the required generated central illustration image for the Final illustration page."
+        }
+      ]
+    },
+    {
+      "id": "REQ-6",
+      "summary": "Apply a consistent romantic handwritten-letters visual theme across all pages (warm paper tones, stationery-like margins, subtle shadows, consistent typography hierarchy) while avoiding blue/purple as primary colors.",
+      "acceptanceCriteria": [
+        "All pages share a consistent letter/stationery look and feel.",
+        "Primary palette uses warm, paper-like tones and reds (e.g., for envelopes); blue/purple are not primary UI colors.",
+        "Buttons/links feel stylistically consistent with the theme (e.g., wax seal/red accents, parchment-styled buttons)."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/index.css",
+          "operation": "modify",
+          "description": "Create global theme tokens/classes for warm paper tones, red accents, subtle shadows, and consistent typography hierarchy (title vs letter text vs buttons), ensuring blue/purple are not used as primary UI colors."
+        },
+        {
+          "path": "frontend/src/components/ThemedButton.tsx",
+          "operation": "create",
+          "description": "Create a small reusable themed button/link component to keep buttons visually consistent with the stationery/wax-seal accent style across pages."
+        },
+        {
+          "path": "frontend/src/pages/HomePage.tsx",
+          "operation": "modify",
+          "description": "Apply the shared theme styles (spacing, shadows, warm palette) and use the shared themed button/link styling for any interactive elements as needed."
+        },
+        {
+          "path": "frontend/src/pages/Letter1Page.tsx",
+          "operation": "modify",
+          "description": "Apply the shared theme styles (stationery margins, subtle shadows, typography hierarchy) and use the shared themed button component for the back button."
+        },
+        {
+          "path": "frontend/src/pages/Letter2Page.tsx",
+          "operation": "modify",
+          "description": "Apply the shared theme styles (stationery margins, subtle shadows, typography hierarchy) and use the shared themed button component for the final navigation button."
+        },
+        {
+          "path": "frontend/src/pages/FinalIllustrationPage.tsx",
+          "operation": "modify",
+          "description": "Apply the shared theme styles to keep typography and spacing consistent with the rest of the letter/stationery aesthetic."
+        }
+      ]
+    },
+    {
+      "id": "REQ-7",
+      "summary": "Add required static generated images under frontend/public/assets/generated and render them in the UI without any backend image fetching.",
+      "acceptanceCriteria": [
+        "All newly generated images exist under frontend/public/assets/generated with the exact filenames specified in imageRequirements.required.",
+        "Home page uses the generated envelope image(s).",
+        "Letter pages use the generated paper texture image for the background.",
+        "Final page uses the generated pattern image and the generated central illustration image.",
+        "No backend endpoints are used to fetch these images."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/public/assets/generated/paper-texture.dim_2048x2048.png",
+          "operation": "create",
+          "description": "Add the required generated image asset: frontend/public/assets/generated/paper-texture.dim_2048x2048.png."
+        },
+        {
+          "path": "frontend/public/assets/generated/envelope-red-1.dim_512x512.png",
+          "operation": "create",
+          "description": "Add the required generated image asset: frontend/public/assets/generated/envelope-red-1.dim_512x512.png."
+        },
+        {
+          "path": "frontend/public/assets/generated/envelope-red-2.dim_512x512.png",
+          "operation": "create",
+          "description": "Add the required generated image asset: frontend/public/assets/generated/envelope-red-2.dim_512x512.png."
+        },
+        {
+          "path": "frontend/public/assets/generated/pattern-hearts-soccer.dim_512x512.png",
+          "operation": "create",
+          "description": "Add the required generated image asset: frontend/public/assets/generated/pattern-hearts-soccer.dim_512x512.png."
+        },
+        {
+          "path": "frontend/public/assets/generated/illustration-soccer-cheer.dim_1200x900.png",
+          "operation": "create",
+          "description": "Add the required generated image asset: frontend/public/assets/generated/illustration-soccer-cheer.dim_1200x900.png."
+        },
+        {
+          "path": "frontend/src/pages/HomePage.tsx",
+          "operation": "modify",
+          "description": "Reference and render the generated envelope images from frontend/public/assets/generated (no backend fetching)."
+        },
+        {
+          "path": "frontend/src/pages/Letter1Page.tsx",
+          "operation": "modify",
+          "description": "Use frontend/public/assets/generated/paper-texture.dim_2048x2048.png as the background (no backend fetching)."
+        },
+        {
+          "path": "frontend/src/pages/Letter2Page.tsx",
+          "operation": "modify",
+          "description": "Use frontend/public/assets/generated/paper-texture.dim_2048x2048.png as the background (no backend fetching)."
+        },
+        {
+          "path": "frontend/src/pages/FinalIllustrationPage.tsx",
+          "operation": "modify",
+          "description": "Use frontend/public/assets/generated/pattern-hearts-soccer.dim_512x512.png as the repeating background and frontend/public/assets/generated/illustration-soccer-cheer.dim_1200x900.png as the centered illustration (no backend fetching)."
+        }
+      ]
+    }
+  ]
+}

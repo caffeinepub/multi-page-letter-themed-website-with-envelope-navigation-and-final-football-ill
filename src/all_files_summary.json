@@ -1,0 +1,19 @@
+{
+  "backend/main.mo": "Empty Motoko actor with no methods.",
+  "feature_evidence.json": "Feature evidence report listing implemented features, related files, and confidence metadata.",
+  "frontend-file-summaries.txt": "Plain-text summaries of major frontend files and their roles in the site.",
+  "frontend/index.css": "Tailwind base/theme configuration defining global OKLCH color variables and dark mode rules.",
+  "frontend/index.html": "Base HTML template with root mount element and script entrypoint.",
+  "frontend/src/App.tsx": "Sets up TanStack Router with routes for home, letter pages, and the final illustration page.",
+  "frontend/src/components/ThemedButton.tsx": "Simple reusable button component applying themed styling.",
+  "frontend/src/hooks/useActor.ts": "Hook that constructs and manages a backend actor based on Internet Identity authentication.",
+  "frontend/src/hooks/useInternetIdentity.ts": "Context provider and hooks for managing Internet Identity login, identity state, and AuthClient setup.",
+  "frontend/src/index.css": "Global Tailwind styles plus imported web fonts and component classes for envelopes, letters, and themed UI.",
+  "frontend/src/main.tsx": "Frontend entrypoint that initializes React, QueryClient, Internet Identity provider, and renders App.",
+  "frontend/src/pages/FinalIllustrationPage.tsx": "Displays the final illustration with a repeating hearts‑and‑soccer background and a fraktur-styled title.",
+  "frontend/src/pages/HomePage.tsx": "Landing page showing the fraktur title and two clickable envelope buttons linking to the letters.",
+  "frontend/src/pages/Letter1Page.tsx": "React page showing the full Letter 1 text with styled paragraphs and a button navigating back to home.",
+  "frontend/src/pages/Letter2Page.tsx": "React page rendering the second long letter with multiple moments described and navigation toward the next page.",
+  "frontend/tailwind.config.js": "Tailwind configuration extending colors, fonts, shadows, animations, and enabling typography, container queries, and animations plugins.",
+  "project_state.json": "Project metadata describing required pages, visuals, fonts, routing, and known issues for the multi‑page letter-themed site."
+}

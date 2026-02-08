@@ -1,0 +1,140 @@
+@import url('https://fonts.googleapis.com/css2?family=UnifrakturMaguntia&family=Dancing+Script:wght@400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+    :root {
+        --radius: 0.625rem;
+        --background: 0.98 0.01 40;
+        --foreground: 0.25 0.05 30;
+        --card: 0.97 0.02 45;
+        --card-foreground: 0.25 0.05 30;
+        --popover: 0.97 0.02 45;
+        --popover-foreground: 0.25 0.05 30;
+        --primary: 0.45 0.15 15;
+        --primary-foreground: 0.98 0.01 40;
+        --secondary: 0.92 0.03 50;
+        --secondary-foreground: 0.25 0.05 30;
+        --muted: 0.94 0.02 45;
+        --muted-foreground: 0.50 0.03 35;
+        --accent: 0.92 0.03 50;
+        --accent-foreground: 0.25 0.05 30;
+        --destructive: 0.55 0.20 20;
+        --destructive-foreground: 0.98 0.01 40;
+        --border: 0.88 0.02 40;
+        --input: 0.88 0.02 40;
+        --ring: 0.65 0.08 25;
+        --chart-1: 0.65 0.15 15;
+        --chart-2: 0.70 0.12 35;
+        --chart-3: 0.60 0.10 50;
+        --chart-4: 0.75 0.14 25;
+        --chart-5: 0.68 0.16 10;
+    }
+
+    .dark {
+        --background: 0.20 0.03 30;
+        --foreground: 0.95 0.01 40;
+        --card: 0.25 0.04 35;
+        --card-foreground: 0.95 0.01 40;
+        --popover: 0.25 0.04 35;
+        --popover-foreground: 0.95 0.01 40;
+        --primary: 0.85 0.08 40;
+        --primary-foreground: 0.25 0.05 30;
+        --secondary: 0.30 0.04 35;
+        --secondary-foreground: 0.95 0.01 40;
+        --muted: 0.30 0.04 35;
+        --muted-foreground: 0.65 0.03 35;
+        --accent: 0.35 0.05 40;
+        --accent-foreground: 0.95 0.01 40;
+        --destructive: 0.60 0.18 20;
+        --destructive-foreground: 0.25 0.05 30;
+        --border: 0.35 0.04 35;
+        --input: 0.35 0.04 35;
+        --ring: 0.60 0.06 30;
+        --chart-1: 0.65 0.15 15;
+        --chart-2: 0.70 0.12 35;
+        --chart-3: 0.60 0.10 50;
+        --chart-4: 0.75 0.14 25;
+        --chart-5: 0.68 0.16 10;
+    }
+
+    * {
+        @apply border-border;
+    }
+    body {
+        @apply bg-background text-foreground;
+    }
+}
+
+@layer components {
+    /* Title font - Fraktur/Blackletter style */
+    .title-fraktur {
+        font-family: 'UnifrakturMaguntia', cursive;
+        letter-spacing: 0.02em;
+        line-height: 1.2;
+    }
+
+    /* Envelope containers */
+    .envelope-container {
+        @apply relative flex flex-col items-center gap-4 cursor-pointer transition-all duration-300;
+    }
+
+    .envelope-label {
+        @apply text-xl font-semibold text-[oklch(0.35_0.08_20)] tracking-wide;
+        font-family: 'Dancing Script', cursive;
+    }
+
+    /* Letter pages */
+    .letter-page {
+        @apply min-h-screen relative overflow-auto;
+        background-image: url('/assets/generated/paper-texture.dim_2048x2048.png');
+        background-size: cover;
+        background-position: center;
+        background-attachment: fixed;
+    }
+
+    .letter-container {
+        @apply max-w-4xl mx-auto px-8 py-16 md:px-16 md:py-24;
+    }
+
+    .letter-content {
+        @apply bg-[oklch(0.98_0.01_45/0.85)] backdrop-blur-sm rounded-lg p-8 md:p-12 shadow-2xl;
+        font-family: 'Dancing Script', cursive;
+        font-size: 1.125rem;
+        line-height: 2;
+        color: oklch(0.25 0.05 30);
+        border: 2px solid oklch(0.85 0.03 40);
+    }
+
+    .letter-content p {
+        @apply mb-6;
+    }
+
+    .letter-greeting {
+        @apply text-2xl font-semibold mb-8;
+    }
+
+    .letter-signature {
+        @apply text-xl font-bold mt-12 text-right;
+    }
+
+    .letter-button-container {
+        @apply flex justify-center mt-12;
+    }
+
+    /* Themed button */
+    .themed-button {
+        @apply px-8 py-4 rounded-full text-lg font-semibold transition-all duration-300;
+        @apply bg-[oklch(0.45_0.15_15)] text-[oklch(0.98_0.01_40)];
+        @apply hover:bg-[oklch(0.40_0.18_15)] hover:scale-105 hover:shadow-xl;
+        @apply active:scale-95;
+        font-family: 'Dancing Script', cursive;
+        box-shadow: 0 4px 12px oklch(0.45 0.15 15 / 0.3);
+    }
+
+    .themed-button:hover {
+        box-shadow: 0 8px 24px oklch(0.45 0.15 15 / 0.4);
+    }
+}

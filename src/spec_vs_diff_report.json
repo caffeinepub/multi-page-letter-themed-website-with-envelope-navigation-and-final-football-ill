@@ -1,0 +1,88 @@
+{
+  "kind": "spec_vs_diff_report",
+  "version": "1.0",
+  "generatedAt": "2026-02-08T10:55:45.847Z",
+  "summary": "Core 4-page routing and page components were added, with envelope-based navigation and themed styling. However, several key spec requirements are either missing or not verifiably satisfied from the diff: exact letter text fidelity, bundled/embedded (non-remote) fonts, and the required generated image assets under frontend/public/assets/generated. The diff also introduces unrequested footer/attribution and authentication/backend plumbing.",
+  "missing_requirements": [
+    {
+      "id": "REQ-2",
+      "requirement": "Use a bundled/embedded blackletter/fraktur web font for the Home page title (do not rely on device fonts).",
+      "reason": "The CSS imports fonts from Google Fonts via a remote @import, which is not bundled/embedded in the project.",
+      "evidence": [
+        "frontend/src/index.css"
+      ]
+    },
+    {
+      "id": "REQ-3",
+      "requirement": "Render Letter 1 text exactly as provided (including punctuation, line breaks, emojis, and curly quotes).",
+      "reason": "Letter 1 content differs from the provided text (e.g., curly apostrophes/quotes converted to straight quotes, and other punctuation/spacing differences).",
+      "evidence": [
+        "frontend/src/pages/Letter1Page.tsx"
+      ]
+    },
+    {
+      "id": "REQ-4",
+      "requirement": "Render Letter 2 text exactly as provided (including punctuation, line breaks, emojis).",
+      "reason": "The visible portion of Letter 2 already shows text normalization/changes (e.g., 'You’re' rendered as \"You're\", spacing altered), and the file is truncated so exact match cannot be verified.",
+      "evidence": [
+        "frontend/src/pages/Letter2Page.tsx"
+      ]
+    },
+    {
+      "id": "REQ-7",
+      "requirement": "Add all required static image assets under frontend/public/assets/generated with the exact specified filenames and use them in the UI.",
+      "reason": "UI references the asset paths, but the diff shows no added files under frontend/public/assets/generated, so the required images and exact filenames are not verifiably present.",
+      "evidence": [
+        "frontend/src/pages/HomePage.tsx",
+        "frontend/src/pages/FinalIllustrationPage.tsx",
+        "frontend/src/index.css"
+      ]
+    }
+  ],
+  "hallucinated_features": [
+    {
+      "description": "Added footer attribution/link (\"© 2026. Built with ❤️ using caffeine.ai\") on Home and Final pages.",
+      "reason": "Not requested in any requirement/AC; adds extra content and an external link.",
+      "evidence": [
+        "frontend/src/pages/HomePage.tsx",
+        "frontend/src/pages/FinalIllustrationPage.tsx"
+      ]
+    },
+    {
+      "description": "Introduced Internet Identity provider wiring and React Query setup (QueryClientProvider) despite auth/backend calls being non-required.",
+      "reason": "BuildRequest explicitly says authentication is not required and site should not require backend calls; this adds unrequested plumbing (even if not used by pages).",
+      "evidence": [
+        "frontend/src/main.tsx",
+        "frontend/src/hooks/useInternetIdentity.ts",
+        "frontend/src/hooks/useActor.ts"
+      ]
+    },
+    {
+      "description": "Added a backend Motoko actor stub (actor {}).",
+      "reason": "The website is specified as frontend-only; backend changes are not requested for this build.",
+      "evidence": [
+        "backend/main.mo"
+      ]
+    }
+  ],
+  "confidence": 0.72,
+  "changed_files": [
+    "all_files_summary.json",
+    "backend/main.mo",
+    "frontend-file-summaries.txt",
+    "frontend/index.css",
+    "frontend/index.html",
+    "frontend/src/App.tsx",
+    "frontend/src/components/ThemedButton.tsx",
+    "frontend/src/hooks/useActor.ts",
+    "frontend/src/hooks/useInternetIdentity.ts",
+    "frontend/src/index.css",
+    "frontend/src/main.tsx",
+    "frontend/src/pages/FinalIllustrationPage.tsx",
+    "frontend/src/pages/HomePage.tsx",
+    "frontend/src/pages/Letter1Page.tsx",
+    "frontend/src/pages/Letter2Page.tsx",
+    "frontend/tailwind.config.js",
+    "project_state.json"
+  ]
+}

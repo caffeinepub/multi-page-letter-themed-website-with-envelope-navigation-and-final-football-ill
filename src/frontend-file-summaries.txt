@@ -1,0 +1,10 @@
+{
+  "frontend/src/App.tsx": "Main application component that sets up TanStack Router with four routes (home, letter1, letter2, forever) and provides the RouterProvider.",
+  "frontend/src/pages/HomePage.tsx": "Home page displaying the fraktur-styled title and two clickable red envelope images that navigate to the respective letter pages, with the exact copy requested.",
+  "frontend/src/pages/Letter1Page.tsx": "First letter page with paper texture background, cursive font, and the complete first letter text with a button to return home.",
+  "frontend/src/pages/Letter2Page.tsx": "Second letter page with paper texture background, cursive font, and the complete second letter text with a button to navigate to the final page.",
+  "frontend/src/pages/FinalIllustrationPage.tsx": "Final page with white background, repeating hearts and soccer balls pattern, centered illustration, and \"forever😃😝\" text.",
+  "frontend/src/components/ThemedButton.tsx": "Reusable themed button component styled to match the romantic letter aesthetic with warm colors and cursive font.",
+  "frontend/src/index.css": "Global styles with OKLCH color system customized for warm paper tones, embedded Google Fonts (UnifrakturMaguntia for fraktur title, Dancing Script for cursive letters), and letter-themed component classes.",
+  "frontend/tailwind.config.js": "Tailwind configuration extended with custom fonts (fraktur, cursive), warm color palette, and letter-specific shadow utilities."
+}

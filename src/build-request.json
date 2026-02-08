@@ -1,0 +1,171 @@
+{
+  "kind": "build_request",
+  "title": "Multi-page letter-themed website with envelope navigation and final football illustration page",
+  "priority": "normal",
+  "requirements": [
+    {
+      "id": "REQ-1",
+      "text": "Create a 4-page frontend-only website with client-side navigation: (1) Home page, (2) Letter 1 page, (3) Letter 2 page, (4) Final illustration page. Ensure each page is accessible via buttons/links as described, without requiring authentication or backend calls.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "Create a website where in the first page it is written ... underneath the sentence place two similar looking red sealed envelopes, labelled \"letter 1\" and \"letter 2\" ... when the person clicks the first letter it takes them to page ... then once the person clicks the second letter option their taken to another page ... include a button below which leads to a new page"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Home page renders and provides navigation to Letter 1 and Letter 2 pages.",
+        "Letter 1 page includes a button that navigates back to the Home page.",
+        "Letter 2 page includes a button that navigates to the Final illustration page.",
+        "All navigation works via in-app routing (no full page reload required for navigation)."
+      ]
+    },
+    {
+      "id": "REQ-2",
+      "text": "Implement the Home page content and layout:\n- Display the title text exactly as: \"𝕸𝖞 𝖑𝖊𝖙𝖙𝖊𝖗𝖘 𝖙𝖔 𝖞𝖔𝖚(sidharth) 😝\".\n- Use a font styling that matches the blackletter/fraktur look of the provided title as closely as possible by bundling/embedding an appropriate web font (do not rely on device fonts).\n- Under the title, display two similar-looking red sealed envelope visuals, labeled \"letter 1\" and \"letter 2\".\n- Below the envelopes, show the note exactly as: \"(pick letter 1 first)\".\n- Clicking the \"letter 1\" envelope navigates to the Letter 1 page; clicking \"letter 2\" navigates to the Letter 2 page.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "in the first page it is written \"𝕸𝖞 𝖑𝖊𝖙𝖙𝖊𝖗𝖘 𝖙𝖔 𝖞𝖔𝖚(sidharth) 😝\" written in the exact font I have written it in, underneath the sentence place two similar looking red sealed envelopes, labelled \"letter 1\" and \"letter 2\" and below In brackets write( pick letter 1 first)"
+        ]
+      },
+      "acceptanceCriteria": [
+        "The Home page title text matches the provided string exactly (including emojis and parentheses).",
+        "The title uses an embedded web font with a blackletter/fraktur appearance (not a default system font).",
+        "Two envelope visuals are visible, styled similarly and clearly red/sealed, each with the correct label.",
+        "Clicking each envelope navigates to the correct letter page.",
+        "The text \"(pick letter 1 first)\" is displayed exactly under the envelopes."
+      ]
+    },
+    {
+      "id": "REQ-3",
+      "text": "Implement the Letter 1 page with a readable copperplate-calligraphy-style cursive font (embedded/bundled web font; not device-dependent), and a letter-paper themed background texture. Render the following letter text exactly (including punctuation, line breaks, and emojis):\n\n\"Dear sidharth(hehe hello),\n\nLetters are my love language so yuh,\n\nYou see I truly care about you — not in that loud way, where I call u my life partner or oxygen cylinder 🤭, but in a steady, constant one. Andha kutty moments’la,  I catch myself wondering if you’re okay, if you’re well, if you’re happy. It comes naturally, without trying.\n\nWhenever you’re unwell, even slightly, I worry and pray that you feel better soon. And when you have the smallest ache or injury, my first thought is wishing I could take it away for you — or at least make it lighter, maybe even give the pain to myself hehe, na enna irundhalum adipatu Iruka than poran so yuhh, it's just that your well-being genuinely matters to me.\n\nI really only wish and dream to not only date you, but genuinely get to know YOU  and be closer with you — even if that closeness is just friendship. I’d be happy with that, in this universe and any other where things align. Having you in my life, in any form, would mean a lot to me( kinda cringe na hehe,just feelings anna dw).\n\nI didn’t write this to pressure or expect anything — just to be honest, and kind, and real.\n\nSincerely,\nSHARAAAAAAAA(akshara dumbie, remember shara is my nickname)\"\n\nAt the end of the letter, add a button with the exact label: \"go back for second letter\" that navigates back to the Home page.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "when the person clicks the first letter it takes them to page, where a letter is written stating ... the font should be slightly copperplate calligraphy cursive,but be able to understand also, then the background should be as if it is paper used to write a letter, full letter theme I want, then in the end of the letter there should be a button which says \"go back for second letter\" and once they click it they go back to the home page"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Letter 1 page uses an embedded cursive/calligraphy font that is readable and visually copperplate-inspired.",
+        "Letter 1 page background resembles letter paper (texture).",
+        "The Letter 1 text content matches exactly (including emojis and line breaks).",
+        "A button labeled exactly \"go back for second letter\" is present at the end and returns to Home page when clicked."
+      ]
+    },
+    {
+      "id": "REQ-4",
+      "text": "Implement the Letter 2 page with the same cursive/calligraphy font styling and the same letter-paper themed background as Letter 1. Render the following letter text exactly (including punctuation, line breaks, and emojis):\n\n\"Hello again lol,\n\nJust wanted to include that, You’re genuinely my favourite footballer. Not just because you play well (which definitely  do), but because watching you play makes me want to believe in effort,  and passion a little more, and well who wouldn't want to support a person they luv. Every time you tell me you have a match, I do something quietly silly but very real—I pray. I pray for my younger brother to play good football, and right after that, I pray for you too. That you win, that you play well, that you come off the field proud of yourself, cause not a day should you think bad of yourself or think your not worth anything( dramatic start naa, guess literature made me like that lol).\n\n\nNo matter what, I’ll always be there for you and support you—even on days when I don’t know how to support myself. I’ll always cheer for you, even if it’s from afar, even if you never hear it. And no matter what you do, I’ll be there for you—always— even when you aren’t.\nI don’t expect anything from you. I just want you to know that somewhere out there, someone genuinely believes in you and wants the best for you, always( ALWAYSS DAA, NOT APA IPA AND ALL). Na onnuku pritvhi allavuku azagha matain analum I care more bout u, not really more, just you know that different type of care when someone keeps you happy even when they do the smallest things.\n\nHere are some moments you might wanna know;\nMoment one:- I have already told this,but that day before ur fest at school I LITERALLY skipped half PA, because i was to busy watching u play football and cheering,but mainly I skipped it cus my friend was negotiating and using my help to negotiate the IT sirs to get her laptop back. But still highlight the part about YOU\n\nMoment two:- I have also told this but when u came back from your field trip I was sooo happy cus I miss my( not my but yuh ) little hot crush ( hehe lol, just trying to make u laugh here and there and not TEAR UP and think I'm being dramatic and cringe), anyways back to the thing, and as my friends kept talking about something I couldn't help but lie my head on top of my hand and just admire u unconsciously while again unconsciously smiling(hehe ne patturuka maata).\n\n Moment three:- I'm pretty sure I haven't told this, but that day at lunch when u and bhairav were talking then suddenly giggling like MANIACS, then u left, I asked that idiotic bhairav what happened and well when he said you both were talking and then you pointed at me, just NONCHALANTLY eating my JUICY TASTY ORANGEE, since I didn't have my precious banana( the fruit da dw), and then you both started laughing at the way I sat and peeled and ate it, which umm very rude, did make me blush for some reason, yk? Just knowing you noticed me.\n\nyou might text me out of pity or sympathy and not to make me sad, but even if you don't want to text me and don't like it( even though u say you don't) you don't have to, cause no matter what even if it hurts you not replying, I want you to be happy that's all😝😃\n(Have a crazy day,which makes you super silly and chalant like meeeeeee you smart ass)\"\n\nBelow the letter, add a button that navigates to the Final illustration page.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "then once the person clicks the second letter option their taken to another page where it is written in letter format ... Then it should have the same cursive, and background should be letter vibes like i said. Then include a button below which leads to a new page"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Letter 2 page uses the same embedded cursive/calligraphy font as Letter 1.",
+        "Letter 2 page background matches the same letter-paper theme as Letter 1.",
+        "The Letter 2 text content matches exactly (including emojis and line breaks).",
+        "A button exists below the letter that navigates to the Final illustration page."
+      ]
+    },
+    {
+      "id": "REQ-5",
+      "text": "Implement the Final illustration page:\n- White background.\n- A repeating decorative pattern using hearts and soccer balls.\n- Centered illustration showing a brown guy playing football (soccer) and a girl wearing the same jersey admiring him and cheering from the audience.\n- Below the illustration, display the text exactly: \"forever😃😝\".",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "Then include a button below which leads to a new page with white bg with hearts  and soccer balls to, in middle it should include a brown guy playing football(soccer) and a girl wearing the same jersey as him admiring him and cheering him from the audience and below it should be written \"forever😃😝\""
+        ]
+      },
+      "acceptanceCriteria": [
+        "Final page background is white.",
+        "A hearts + soccer balls repeating pattern is visible.",
+        "A centered illustration matching the described scene is displayed.",
+        "The text \"forever😃😝\" appears below the illustration exactly."
+      ]
+    },
+    {
+      "id": "REQ-6",
+      "text": "Define and apply a coherent visual theme across all pages consistent with a romantic 'handwritten letters' aesthetic: warm paper tones, subtle shadows, generous margins like stationery, and consistent typography hierarchy (title vs letter text vs buttons). Avoid blue/purple as primary colors.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ]
+      },
+      "acceptanceCriteria": [
+        "All pages share a consistent letter/stationery look and feel.",
+        "Primary palette uses warm, paper-like tones and reds (e.g., for envelopes); blue/purple are not primary UI colors.",
+        "Buttons/links feel stylistically consistent with the theme (e.g., wax seal/red accents, parchment-styled buttons)."
+      ]
+    },
+    {
+      "id": "REQ-7",
+      "text": "Add required static image assets to the project under frontend/public/assets/generated and render them in the UI (do not serve images from the backend). Use these images for: red sealed envelopes on the Home page, paper texture background for letter pages, the hearts+soccer pattern, and the final illustration.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ]
+      },
+      "acceptanceCriteria": [
+        "All newly generated images exist under frontend/public/assets/generated with the exact filenames specified in imageRequirements.required.",
+        "Home page uses the generated envelope image(s).",
+        "Letter pages use the generated paper texture image for the background.",
+        "Final page uses the generated pattern image and the generated central illustration image.",
+        "No backend endpoints are used to fetch these images."
+      ]
+    }
+  ],
+  "constraints": [
+    "Frontend files under frontend/src/hooks/useInternetIdentity.ts, frontend/src/hooks/useInternetIdentity.tsx, frontend/src/hooks/useActor.ts, frontend/src/main.tsx, and frontend/src/components/ui must not be edited (compose them instead).",
+    "Keep the backend as a single Motoko actor; do not add additional backend services.",
+    "Do not introduce third-party authentication; Internet Identity is the only supported auth (and is not required for this build)."
+  ],
+  "nonGoals": [
+    "User accounts, logins, or personalization.",
+    "Saving letters to backend storage or editing letters in-app.",
+    "Payments, messaging, notifications, real-time features, or external API integrations."
+  ],
+  "imageRequirements": {
+    "required": [
+      "Paper texture background, warm off-white parchment with subtle fibers and faint vignette (paper-texture.dim_2048x2048.png)",
+      "Two matching red sealed envelope illustrations (same style), front view, minimal shading (envelope-red-1.dim_512x512.png)",
+      "Two matching red sealed envelope illustrations (same style), front view, minimal shading (envelope-red-2.dim_512x512.png)",
+      "Seamless repeating pattern tile with small hearts and soccer balls on white (pattern-hearts-soccer.dim_512x512.png)",
+      "Centered illustration: brown guy playing soccer, girl in matching jersey cheering from audience, clean cute illustration style on transparent background (illustration-soccer-cheer.dim_1200x900.png)"
+    ],
+    "edits": []
+  },
+  "userProfileUpdate": {
+    "goalsToAdd": [
+      "Build a multi-page letter-themed website with envelope navigation and a final illustration scene."
+    ],
+    "goalsToRemove": [],
+    "preferencesToAdd": [
+      "Letter pages should use a readable copperplate-calligraphy-style cursive font with a paper-texture background.",
+      "Home title should use a blackletter/fraktur-style font closely matching the provided glyphs.",
+      "Use a romantic handwritten-letters visual theme; avoid blue/purple as primary colors."
+    ],
+    "preferencesToRemove": [],
+    "miscToAdd": [],
+    "miscToRemove": [],
+    "fieldsToSet": {},
+    "fieldsToDelete": []
+  }
+}

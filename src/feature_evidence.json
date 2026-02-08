@@ -1,0 +1,146 @@
+{
+  "kind": "feature_evidence_report",
+  "features": [
+    {
+      "featureId": "feature-create-a-4-page-frontend-only-website-with-client-side-navigation-1-home-page-2-letter-1-page-3-letter-2-page-4-final-illustration-page-ensure-each-page-is-accessible-via-buttons-links-as-described-without-requiring-authentication-or-backend-calls",
+      "featureTitle": "Create a 4-page frontend-only website with client-side navigation: (1) Home page, (2) Letter 1 page, (3) Letter 2 page, (4) Final illustration page. Ensure each page is accessible via buttons/links as described, without requiring authentication or backend calls.",
+      "files": [
+        "frontend/src/App.tsx",
+        "frontend/src/pages/FinalIllustrationPage.tsx",
+        "frontend/src/pages/HomePage.tsx",
+        "frontend/src/pages/Letter1Page.tsx",
+        "frontend/src/pages/Letter2Page.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-1"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-implement-the-home-page-content-and-layout-display-the-title-text-exactly-as-sidharth-use-a-font-styling-that-matches-the-blackletter-fraktur-look-of-the-provided-title-as-closely-as-possible-by-bundling-embedding-an-appropriate-web-font-do-not-rely-on-device-fonts-under-the-title-display-two-similar-looking-red-sealed-envelope-visuals-labeled-letter-1-and-letter-2-below-the-envelopes-show-the-note-exactly-as-pick-letter-1-first-clicking-the-letter-1-envelope-navigates-to-the-letter-1-page-clicking-letter-2-navigates-to-the-letter-2-page",
+      "featureTitle": "Implement the Home page content and layout:\n- Display the title text exactly as: \"𝕸𝖞 𝖑𝖊𝖙𝖙𝖊𝖗𝖘 𝖙𝖔 𝖞𝖔𝖚(sidharth) 😝\".\n- Use a font styling that matches the blackletter/fraktur look of the provided title as closely as possible by bundling/embedding an appropriate web font (do not rely on device fonts).\n- Under the title, display two similar-looking red sealed envelope visuals, labeled \"letter 1\" and \"letter 2\".\n- Below the envelopes, show the note exactly as: \"(pick letter 1 first)\".\n- Clicking the \"letter 1\" envelope navigates to the Letter 1 page; clicking \"letter 2\" navigates to the Letter 2 page.",
+      "files": [
+        "frontend/src/index.css",
+        "frontend/src/pages/HomePage.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-2"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-implement-the-letter-1-page-with-a-readable-copperplate-calligraphy-style-cursive-font-embedded-bundled-web-font-not-device-dependent-and-a-letter-paper-themed-background-texture-render-the-following-letter-text-exactly-including-punctuation-line-breaks-and-emojis-dear-sidharth-hehe-hello-letters-are-my-love-language-so-yuh-you-see-i-truly-care-about-you-not-in-that-loud-way-where-i-call-u-my-life-partner-or-oxygen-cylinder-but-in-a-steady-constant-one-andha-kutty-moments-la-i-catch-myself-wondering-if-you-re-okay-if-you-re-well-if-you-re-happy-it-comes-naturally-without-trying-whenever-you-re-unwell-even-slightly-i-worry-and-pray-that-you-feel-better-soon-and-when-you-have-the-smallest-ache-or-injury-my-first-thought-is-wishing-i-could-take-it-away-for-you-or-at-least-make-it-lighter-maybe-even-give-the-pain-to-myself-hehe-na-enna-irundhalum-adipatu-iruka-than-poran-so-yuhh-it-s-just-that-your-well-being-genuinely-matters-to-me-i-really-only-wish-and-dream-to-not-only-date-you-but-genuinely-get-to-know-you-and-be-closer-with-you-even-if-that-closeness-is-just-friendship-i-d-be-happy-with-that-in-this-universe-and-any-other-where-things-align-having-you-in-my-life-in-any-form-would-mean-a-lot-to-me-kinda-cringe-na-hehe-just-feelings-anna-dw-i-didn-t-write-this-to-pressure-or-expect-anything-just-to-be-honest-and-kind-and-real-sincerely-sharaaaaaaaa-akshara-dumbie-remember-shara-is-my-nickname-at-the-end-of-the-letter-add-a-button-with-the-exact-label-go-back-for-second-letter-that-navigates-back-to-the-home-page",
+      "featureTitle": "Implement the Letter 1 page with a readable copperplate-calligraphy-style cursive font (embedded/bundled web font; not device-dependent), and a letter-paper themed background texture. Render the following letter text exactly (including punctuation, line breaks, and emojis):\n\n\"Dear sidharth(hehe hello),\n\nLetters are my love language so yuh,\n\nYou see I truly care about you — not in that loud way, where I call u my life partner or oxygen cylinder 🤭, but in a steady, constant one. Andha kutty moments’la,  I catch myself wondering if you’re okay, if you’re well, if you’re happy. It comes naturally, without trying.\n\nWhenever you’re unwell, even slightly, I worry and pray that you feel better soon. And when you have the smallest ache or injury, my first thought is wishing I could take it away for you — or at least make it lighter, maybe even give the pain to myself hehe, na enna irundhalum adipatu Iruka than poran so yuhh, it's just that your well-being genuinely matters to me.\n\nI really only wish and dream to not only date you, but genuinely get to know YOU  and be closer with you — even if that closeness is just friendship. I’d be happy with that, in this universe and any other where things align. Having you in my life, in any form, would mean a lot to me( kinda cringe na hehe,just feelings anna dw).\n\nI didn’t write this to pressure or expect anything — just to be honest, and kind, and real.\n\nSincerely,\nSHARAAAAAAAA(akshara dumbie, remember shara is my nickname)\"\n\nAt the end of the letter, add a button with the exact label: \"go back for second letter\" that navigates back to the Home page.",
+      "files": [
+        "frontend/src/index.css",
+        "frontend/src/pages/Letter1Page.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-3"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-implement-the-letter-2-page-with-the-same-cursive-calligraphy-font-styling-and-the-same-letter-paper-themed-background-as-letter-1-render-the-following-letter-text-exactly-including-punctuation-line-breaks-and-emojis-hello-again-lol-just-wanted-to-include-that-you-re-genuinely-my-favourite-footballer-not-just-because-you-play-well-which-definitely-do-but-because-watching-you-play-makes-me-want-to-believe-in-effort-and-passion-a-little-more-and-well-who-wouldn-t-want-to-support-a-person-they-luv-every-time-you-tell-me-you-have-a-match-i-do-something-quietly-silly-but-very-real-i-pray-i-pray-for-my-younger-brother-to-play-good-football-and-right-after-that-i-pray-for-you-too-that-you-win-that-you-play-well-that-you-come-off-the-field-proud-of-yourself-cause-not-a-day-should-you-think-bad-of-yourself-or-think-your-not-worth-anything-dramatic-start-naa-guess-literature-made-me-like-that-lol-no-matter-what-i-ll-always-be-there-for-you-and-support-you-even-on-days-when-i-don-t-know-how-to-support-myself-i-ll-always-cheer-for-you-even-if-it-s-from-afar-even-if-you-never-hear-it-and-no-matter-what-you-do-i-ll-be-there-for-you-always-even-when-you-aren-t-i-don-t-expect-anything-from-you-i-just-want-you-to-know-that-somewhere-out-there-someone-genuinely-believes-in-you-and-wants-the-best-for-you-always-alwayss-daa-not-apa-ipa-and-all-na-onnuku-pritvhi-allavuku-azagha-matain-analum-i-care-more-bout-u-not-really-more-just-you-know-that-different-type-of-care-when-someone-keeps-you-happy-even-when-they-do-the-smallest-things-here-are-some-moments-you-might-wanna-know-moment-one-i-have-already-told-this-but-that-day-before-ur-fest-at-school-i-literally-skipped-half-pa-because-i-was-to-busy-watching-u-play-football-and-cheering-but-mainly-i-skipped-it-cus-my-friend-was-negotiating-and-using-my-help-to-negotiate-the-it-sirs-to-get-her-laptop-back-but-still-highlight-the-part-about-you-moment-two-i-have-also-told-this-but-when-u-came-back-from-your-field-trip-i-was-sooo-happy-cus-i-miss-my-not-my-but-yuh-little-hot-crush-hehe-lol-just-trying-to-make-u-laugh-here-and-there-and-not-tear-up-and-think-i-m-being-dramatic-and-cringe-anyways-back-to-the-thing-and-as-my-friends-kept-talking-about-something-i-couldn-t-help-but-lie-my-head-on-top-of-my-hand-and-just-admire-u-unconsciously-while-again-unconsciously-smiling-hehe-ne-patturuka-maata-moment-three-i-m-pretty-sure-i-haven-t-told-this-but-that-day-at-lunch-when-u-and-bhairav-were-talking-then-suddenly-giggling-like-maniacs-then-u-left-i-asked-that-idiotic-bhairav-what-happened-and-well-when-he-said-you-both-were-talking-and-then-you-pointed-at-me-just-nonchalantly-eating-my-juicy-tasty-orangee-since-i-didn-t-have-my-precious-banana-the-fruit-da-dw-and-then-you-both-started-laughing-at-the-way-i-sat-and-peeled-and-ate-it-which-umm-very-rude-did-make-me-blush-for-some-reason-yk-just-knowing-you-noticed-me-you-might-text-me-out-of-pity-or-sympathy-and-not-to-make-me-sad-but-even-if-you-don-t-want-to-text-me-and-don-t-like-it-even-though-u-say-you-don-t-you-don-t-have-to-cause-no-matter-what-even-if-it-hurts-you-not-replying-i-want-you-to-be-happy-that-s-all-have-a-crazy-day-which-makes-you-super-silly-and-chalant-like-meeeeeee-you-smart-ass-below-the-letter-add-a-button-that-navigates-to-the-final-illustration-page",
+      "featureTitle": "Implement the Letter 2 page with the same cursive/calligraphy font styling and the same letter-paper themed background as Letter 1. Render the following letter text exactly (including punctuation, line breaks, and emojis):\n\n\"Hello again lol,\n\nJust wanted to include that, You’re genuinely my favourite footballer. Not just because you play well (which definitely  do), but because watching you play makes me want to believe in effort,  and passion a little more, and well who wouldn't want to support a person they luv. Every time you tell me you have a match, I do something quietly silly but very real—I pray. I pray for my younger brother to play good football, and right after that, I pray for you too. That you win, that you play well, that you come off the field proud of yourself, cause not a day should you think bad of yourself or think your not worth anything( dramatic start naa, guess literature made me like that lol).\n\n\nNo matter what, I’ll always be there for you and support you—even on days when I don’t know how to support myself. I’ll always cheer for you, even if it’s from afar, even if you never hear it. And no matter what you do, I’ll be there for you—always— even when you aren’t.\nI don’t expect anything from you. I just want you to know that somewhere out there, someone genuinely believes in you and wants the best for you, always( ALWAYSS DAA, NOT APA IPA AND ALL). Na onnuku pritvhi allavuku azagha matain analum I care more bout u, not really more, just you know that different type of care when someone keeps you happy even when they do the smallest things.\n\nHere are some moments you might wanna know;\nMoment one:- I have already told this,but that day before ur fest at school I LITERALLY skipped half PA, because i was to busy watching u play football and cheering,but mainly I skipped it cus my friend was negotiating and using my help to negotiate the IT sirs to get her laptop back. But still highlight the part about YOU\n\nMoment two:- I have also told this but when u came back from your field trip I was sooo happy cus I miss my( not my but yuh ) little hot crush ( hehe lol, just trying to make u laugh here and there and not TEAR UP and think I'm being dramatic and cringe), anyways back to the thing, and as my friends kept talking about something I couldn't help but lie my head on top of my hand and just admire u unconsciously while again unconsciously smiling(hehe ne patturuka maata).\n\n Moment three:- I'm pretty sure I haven't told this, but that day at lunch when u and bhairav were talking then suddenly giggling like MANIACS, then u left, I asked that idiotic bhairav what happened and well when he said you both were talking and then you pointed at me, just NONCHALANTLY eating my JUICY TASTY ORANGEE, since I didn't have my precious banana( the fruit da dw), and then you both started laughing at the way I sat and peeled and ate it, which umm very rude, did make me blush for some reason, yk? Just knowing you noticed me.\n\nyou might text me out of pity or sympathy and not to make me sad, but even if you don't want to text me and don't like it( even though u say you don't) you don't have to, cause no matter what even if it hurts you not replying, I want you to be happy that's all😝😃\n(Have a crazy day,which makes you super silly and chalant like meeeeeee you smart ass)\"\n\nBelow the letter, add a button that navigates to the Final illustration page.",
+      "files": [
+        "frontend/src/index.css",
+        "frontend/src/pages/Letter2Page.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-4"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-implement-the-final-illustration-page-white-background-a-repeating-decorative-pattern-using-hearts-and-soccer-balls-centered-illustration-showing-a-brown-guy-playing-football-soccer-and-a-girl-wearing-the-same-jersey-admiring-him-and-cheering-from-the-audience-below-the-illustration-display-the-text-exactly-forever",
+      "featureTitle": "Implement the Final illustration page:\n- White background.\n- A repeating decorative pattern using hearts and soccer balls.\n- Centered illustration showing a brown guy playing football (soccer) and a girl wearing the same jersey admiring him and cheering from the audience.\n- Below the illustration, display the text exactly: \"forever😃😝\".",
+      "files": [
+        "frontend/src/pages/FinalIllustrationPage.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-5"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-define-and-apply-a-coherent-visual-theme-across-all-pages-consistent-with-a-romantic-handwritten-letters-aesthetic-warm-paper-tones-subtle-shadows-generous-margins-like-stationery-and-consistent-typography-hierarchy-title-vs-letter-text-vs-buttons-avoid-blue-purple-as-primary-colors",
+      "featureTitle": "Define and apply a coherent visual theme across all pages consistent with a romantic 'handwritten letters' aesthetic: warm paper tones, subtle shadows, generous margins like stationery, and consistent typography hierarchy (title vs letter text vs buttons). Avoid blue/purple as primary colors.",
+      "files": [
+        "frontend/src/components/ThemedButton.tsx",
+        "frontend/src/index.css",
+        "frontend/src/pages/FinalIllustrationPage.tsx",
+        "frontend/src/pages/HomePage.tsx",
+        "frontend/src/pages/Letter1Page.tsx",
+        "frontend/src/pages/Letter2Page.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-6"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-add-required-static-image-assets-to-the-project-under-frontend-public-assets-generated-and-render-them-in-the-ui-do-not-serve-images-from-the-backend-use-these-images-for-red-sealed-envelopes-on-the-home-page-paper-texture-background-for-letter-pages-the-hearts-soccer-pattern-and-the-final-illustration",
+      "featureTitle": "Add required static image assets to the project under frontend/public/assets/generated and render them in the UI (do not serve images from the backend). Use these images for: red sealed envelopes on the Home page, paper texture background for letter pages, the hearts+soccer pattern, and the final illustration.",
+      "files": [
+        "frontend/src/pages/FinalIllustrationPage.tsx",
+        "frontend/src/pages/HomePage.tsx",
+        "frontend/src/pages/Letter1Page.tsx",
+        "frontend/src/pages/Letter2Page.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-7"
+      ],
+      "confidence": "high"
+    }
+  ]
+}
